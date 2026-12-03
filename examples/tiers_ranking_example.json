@@ -1,0 +1,32 @@
+{
+  "fps": 30,
+  "tiers": {
+    "tier1": 0.10,
+    "tier2": 0.22,
+    "tier_para": 0.30,
+    "tier3": 0.45,
+    "tier4": 0.50,
+    "head": 0.10,
+    "tail": 0.40
+  },
+  "tier3_cues": [2, 8, 17, 25, 33],
+  "tier4_cues": [41],
+  "scenes": [
+    { "sceneId": 1, "title": "开场钩子", "cueRange": [1, 2] },
+    { "sceneId": 2, "title": "NO.5 玻尔·成就", "cueRange": [3, 6] },
+    { "sceneId": 3, "title": "NO.5 玻尔·课本痛点", "cueRange": [7, 8] },
+    { "sceneId": 4, "title": "NO.4 伽利略·成就", "cueRange": [9, 15] },
+    { "sceneId": 5, "title": "NO.4 伽利略·课本痛点", "cueRange": [16, 17] },
+    { "sceneId": 6, "title": "NO.3 麦克斯韦·成就", "cueRange": [18, 21] },
+    { "sceneId": 7, "title": "NO.3 麦克斯韦·课本痛点", "cueRange": [22, 25] },
+    { "sceneId": 8, "title": "NO.2 爱因斯坦·成就", "cueRange": [26, 29] },
+    { "sceneId": 9, "title": "NO.2 爱因斯坦·课本痛点", "cueRange": [30, 33] },
+    { "sceneId": 10, "title": "NO.1 牛顿·成就", "cueRange": [34, 39] },
+    { "sceneId": 11, "title": "NO.1 牛顿·课本痛点", "cueRange": [40, 41] },
+    { "sceneId": 12, "title": "情绪神反转", "cueRange": [42, 49] },
+    { "sceneId": 13, "title": "产品演示与互动", "cueRange": [50, 71] },
+    { "sceneId": 14, "title": "方法论升华", "cueRange": [72, 77] },
+    { "sceneId": 15, "title": "品牌背书与金句", "cueRange": [78, 87] },
+    { "sceneId": 16, "title": "直播间引流 CTA", "cueRange": [88, 89] }
+  ]
+}
